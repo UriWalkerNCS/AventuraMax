@@ -1,0 +1,4 @@
+pygame==2.6.1
+PyTMX==3.32
+Pillow==12.3.0
+pyinstaller>=6.13,<7

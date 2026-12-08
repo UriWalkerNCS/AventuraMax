@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+venv/
+build/
+dist/
+*.spec
+.env
+.cursor/
+build_windows.bat
